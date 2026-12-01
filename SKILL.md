@@ -2,7 +2,7 @@
 
 Make AI fashion editorial video the BUNISORA STUDIO way, inspired by @ditostudio_. Lock the character first, board the story, break the action into timed beats, then generate clip by clip in Flow and stitch the renders as they come out.
 
-Source for this method is the Threads post by @ditostudio_ on 30 November 2026. It shows a young woman in an oversized brown hoodie in a graffiti alley, shot fisheye, and screen recordings of the Flow workflow behind it.
+Source for this method is the Threads post by @ditostudio_ on 30 November 2026. It shows a young woman in an oversized brown hoodie in a graffiti alley, shot fisheye, and screen recordings of the Flow workflow behind it. A profile review on 1 December 2026 added two more methods from the same account. Master Character Product from 25 November 2026, and a structured drone route prompt from 29 November 2026.
 
 ## When to use this skill
 
@@ -25,6 +25,20 @@ Source for this method is the Threads post by @ditostudio_ on 30 November 2026. 
 - Write wardrobe wording once, hyper specifically, and reuse it verbatim in every later prompt. Paraphrasing the wardrobe is the top cause of drift.
 
 - Save the character sheet as the project bible. When a prompt and a generated clip disagree, the sheet wins.
+
+## Lock the product too with a Master Character Product
+
+- For any affiliate or UMKM video, build a Master Character Product before you generate, the same way you build a character sheet for a person.
+
+- Give the product sheet front, side, and detail close ups at the locked ratio, on a plain background, with no text added by you.
+
+- Write the product identity once, hyper specifically, and reuse it verbatim in every later prompt. Fix shape, colour, texture, material, logo and text on the product, packaging, and size relative to a hand or body.
+
+- Let AI change the scene, not the product. When a generated clip changes the product, reject the clip and regenerate from the product sheet, instead of fixing it in editing.
+
+- Start from a single real product photo when there is no shoot. One clear photo plus the product sheet is enough to start an affiliate video.
+
+- For a client product, ask the user for the real product photo and the exact colour and variant name before you write the product sheet. Do not guess a colour or a logo from memory.
 
 ## Board the story, then break down the action
 
@@ -69,6 +83,20 @@ Source for this method is the Threads post by @ditostudio_ on 30 November 2026. 
 - Write the camera lines into the six part prompt. Put lens in the camera part and movement in the same part, not scattered through the prompt.
 
 - Do not present the Meta AI reply under that post as the author prompt. It describes a young male model in a black hoodie and baggy cargo pants, while the video shows a young woman in a brown hoodie and denim shorts. Treat it as an unverified recreation only.
+
+## Use a structured drone shot when the scene needs a flyover
+
+- Use a fake drone shot when a real drone is impossible or too costly, such as a stadium, a construction site, or a wide establishing shot.
+
+- Write the drone move as a structured route, not as a vague description. Give the route as a chain of places, then altitude, then flight speed.
+
+- Use this shape for the route. Start wide in the sky, move through the big landmarks in order, go through a narrow passage, and end on the target.
+
+- Set altitude to Low, Medium, or High, and flight speed to Slow, Medium, or Fast. Slow with a Medium altitude is the safe default for a cinematic flyover.
+
+- Keep one drone move per clip. Do not ask one clip to fly a route and then orbit a person in the same take.
+
+- Adapt the route to the project. A construction flyover can run sky, site overview, crane, building entrance, then the finished unit, while a fashion clip can run sky, street, alley entrance, then the model.
 
 ## Stitch the renders as they come out
 

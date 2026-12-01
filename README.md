@@ -7,16 +7,18 @@ Source: [@ditostudio_ on Threads, 30 Nov 2026](https://www.threads.com/@ditostud
 ## The workflow
 
 1. **Character sheet** — front / side / back / 3-4 views + 3 expression close-ups, locked 9:16, plain background, no text. Wardrobe wording written once, reused verbatim everywhere.
-2. **Storyboard** — one row per shot: beat, emotion, action, camera, location, props.
-3. **Penggal aksi (break down the action)** — timed beats per shot (0–2s, 2–5s…), one main motion per beat, checked against real life.
-4. **Generate in Flow** — story order, 1 clip at a time, max 10s per clip. Observed settings: Omni 1.1 Flash, 9:16, 720p, x1, 10s, 15 AI points per generate, reference images from the gallery. Confirm cost on your own account first.
-5. **Stitch as-is** — renders used exactly as generated, joined in free CapCut. No regrade, no re-edit unless asked.
+2. **Master Character Product** — for affiliate / UMKM video, lock the product the same way: shape, colour, texture, material, logo and text, reused verbatim. AI changes the scene, not the product. Start from a single real product photo when there is no shoot.
+3. **Storyboard** — one row per shot: beat, emotion, action, camera, location, props.
+4. **Penggal aksi (break down the action)** — timed beats per shot (0–2s, 2–5s…), one main motion per beat, checked against real life.
+5. **Generate in Flow** — story order, 1 clip at a time, max 10s per clip. Observed settings: Omni 1.1 Flash, 9:16, 720p, x1, 10s, 15 AI points per generate, reference images from the gallery. Confirm cost on your own account first.
+6. **Stitch as-is** — renders used exactly as generated, joined in free CapCut. No regrade, no re-edit unless asked.
 
 ## The camera formula
 
 - Fisheye / ultra-wide, pronounced barrel distortion, circular vignette
 - Low angle, dynamic tracking / fast dolly-in, handheld feel, one movement per clip
 - Urban streetwear editorial: graffiti alley, overcast cinematic light, energetic walk + pose
+- Structured drone flyover when the scene needs it: route as a chain of places, then altitude (Low / Medium / High), then flight speed (Slow / Medium / Fast). Default: Medium altitude, Slow speed, one drone move per clip.
 
 ## Install
 
