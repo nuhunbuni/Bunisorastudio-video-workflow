@@ -1,6 +1,6 @@
-name: "ditostudio_video_workflow"
-title: "Ditostudio Video Workflow"
-description: "Make AI video the ditostudio way: character sheet first, then storyboard, then break the action into timed beats, then generate clip by clip in Flow with a fisheye plus dynamic camera look and stitch the renders as they come out. Use first for every new AI video project."
+name: "bunisorastudio_video_workflow"
+title: "Bunisora Studio Video Workflow"
+description: "Make AI video the Bunisora Studio way: character sheet first, then storyboard, then break the action into timed beats, then generate clip by clip in Flow with a fisheye plus dynamic camera look and stitch the renders as they come out. Use first for every new AI video project."
 category: "Work and knowledge"
 include_in_prompt: true
 version: 1.0.0

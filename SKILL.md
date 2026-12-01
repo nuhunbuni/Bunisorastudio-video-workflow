@@ -1,6 +1,6 @@
-# Ditostudio Video Workflow
+# Bunisora Studio Video Workflow
 
-Make AI fashion editorial video the way @ditostudio_ does it. Lock the character first, board the story, break the action into timed beats, then generate clip by clip in Flow and stitch the renders as they come out.
+Make AI fashion editorial video the BUNISORA STUDIO way, inspired by @ditostudio_. Lock the character first, board the story, break the action into timed beats, then generate clip by clip in Flow and stitch the renders as they come out.
 
 Source for this method is the Threads post by @ditostudio_ on 30 November 2026. It shows a young woman in an oversized brown hoodie in a graffiti alley, shot fisheye, and screen recordings of the Flow workflow behind it.
 
@@ -8,9 +8,9 @@ Source for this method is the Threads post by @ditostudio_ on 30 November 2026. 
 
 - Read this skill first for every new AI video project, before you write any generation prompt.
 
-- Use it when the user says to make a video like ditostudio, or says character sheet first, or asks for fisheye plus dynamic camera.
+- Use it when the user says to make a video like Bunisora Studio, or says character sheet first, or asks for fisheye plus dynamic camera.
 
-- Delegate the six part cinematic prompt format, the Creative Pack, continuity rules, stitching, and frame verification to your video prompt skill when you have one. This skill decides the order of work and the ditostudio look.
+- Delegate the six part cinematic prompt format, the Creative Pack, continuity rules, stitching, and frame verification to your video prompt skill when you have one. This skill decides the order of work and the Bunisora Studio look.
 
 ## Lock the look before you generate anything
 
@@ -48,7 +48,7 @@ Source for this method is the Threads post by @ditostudio_ on 30 November 2026. 
 
 - Do not run a generate without the user approval for that specific generate. Ask for the shot, the model, the resolution, and the credit cost first.
 
-- Use the Flow settings observed in the ditostudio post as the starting point. That was Omni 1.1 Flash, 9:16, 720p, x1, 10 seconds, 15 AI points per generate, with reference images picked from the phone gallery.
+- Use the Flow settings observed in the source post as the starting point. That was Omni 1.1 Flash, 9:16, 720p, x1, 10 seconds, 15 AI points per generate, with reference images picked from the phone gallery.
 
 - Treat that cost as observed for that model on that day, not as a fixed price. Confirm the current cost before you generate.
 
@@ -56,7 +56,7 @@ Source for this method is the Threads post by @ditostudio_ on 30 November 2026. 
 
 - Keep the count at 1 per generate. Keep rejected clips in a separate rejects folder so the stitch step never picks one up by accident.
 
-## Use the ditostudio camera formula
+## Use the Bunisora Studio camera formula
 
 - Use a fisheye or ultra wide lens look with pronounced barrel distortion and a circular vignette with dark rounded edges.
 

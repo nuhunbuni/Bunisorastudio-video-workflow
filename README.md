@@ -1,6 +1,6 @@
-# ditostudio-video-workflow
+# bunisorastudio-video-workflow
 
-Make AI fashion editorial video the ditostudio way: character sheet first, then storyboard, then break the action into timed beats, then generate clip by clip in Google Flow with a fisheye + dynamic camera look, and stitch the renders as they come out.
+Make AI fashion editorial video the Bunisora Studio way: character sheet first, then storyboard, then break the action into timed beats, then generate clip by clip in Google Flow with a fisheye + dynamic camera look, and stitch the renders as they come out.
 
 Source: [@ditostudio_ on Threads, 30 Nov 2026](https://www.threads.com/@ditostudio_/post/DgXZ-9eE5jv) — an AI fashion editorial (not a real brand shoot) selling an oversized hoodie: fisheye lens + dynamic camera + urban streetwear.
 
@@ -22,8 +22,8 @@ Source: [@ditostudio_ on Threads, 30 Nov 2026](https://www.threads.com/@ditostud
 
 Copy this folder into your agent's skills directory:
 
-- **Muse:** `~/workspace/custom-skills/ditostudio_video_workflow/`
-- **Claude Code / agent skills:** `.claude/skills/ditostudio-video-workflow/`
+- **Muse:** `~/workspace/custom-skills/bunisorastudio_video_workflow/`
+- **Claude Code / agent skills:** `.claude/skills/bunisorastudio-video-workflow/`
 
 Then tell your agent to read `SKILL.md` first before any new AI video project. It delegates six-part cinematic prompts, Creative Pack, continuity, stitching and frame verification to your existing video skill (`muse_video_hybrid` in our setup).
 
